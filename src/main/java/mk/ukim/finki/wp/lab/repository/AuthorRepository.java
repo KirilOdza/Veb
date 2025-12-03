@@ -7,8 +7,11 @@ import java.util.List;
 
 public class AuthorRepository {
 
-    // Returns all authors from the in-memory DataHolder
     public List<Author> findAll() {
         return DataHolder.authors;
+    }
+
+    public Author save(Author rowling) {
+        return null;
     }
 }
